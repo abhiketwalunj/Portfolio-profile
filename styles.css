@@ -1,0 +1,718 @@
+body {
+    color: #666666;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 300;
+    background: #ffffff;
+}
+
+a {
+    color: #AF9483;
+    transition: 0.5s;
+}
+
+a:hover,
+a:active,
+a:focus {
+    color: #666666;
+    outline: none;
+    text-decoration: none;
+}
+
+p {
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Solway', serif;
+    color: #666666;
+    margin: 0 0 15px 0;
+    padding: 0;
+}
+
+.back-to-top {
+    position: fixed;
+    display: none;
+    background: #AF9483;
+    color: #ffffff;
+    width: 44px;
+    height: 44px;
+    text-align: center;
+    line-height: 1;
+    font-size: 16px;
+    border-radius: 50%;
+    right: 15px;
+    bottom: 15px;
+    transition: background 0.5s;
+    z-index: 11;
+}
+
+.back-to-top i {
+    padding-top: 12px;
+    color: #ffffff;
+}
+
+
+/* -------- Header CSS --------- */
+
+.header {
+    background: #AF9483;
+    height: 70px;
+}
+
+.header .logo {
+    margin: 14px 25px 0 0;
+}
+
+.header .logo h1 {
+    font-size: 36px;
+    margin: 0;
+    padding: 2px 0;
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.header .logo h1 a,
+.header .logo h1 a:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .header {
+        height: 50px;
+    }
+    .header .logo {
+        margin: 10px 0 0 0;
+    }
+    .header .logo h1 {
+        padding: 2px 0;
+        font-size: 26px;
+    }
+}
+
+.header .social-nav {
+    margin-top: 15px;
+}
+
+.header .social-nav a {
+    font-size: 24px;
+    margin-left: 15px;
+    color: #fff;
+}
+
+.header .social-nav a:hover {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+
+/* Navigation Menu */
+
+.nav-menu,
+.nav-menu * {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-menu li {
+    position: relative;
+    white-space: nowrap;
+    float: left;
+}
+
+#nav-menu-container {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    #nav-menu-container {
+        display: none;
+    }
+}
+
+.nav-menu a {
+    padding: 22px 15px;
+    text-decoration: none;
+    display: inline-block;
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 16px;
+    outline: none;
+}
+
+.nav-menu a:hover,
+.nav-menu li:hover>a,
+.nav-menu .menu-active>a {
+    color: #000000;
+}
+
+
+/* ------- Header Title -------- */
+
+.section-header h2,
+.section-header h3 {
+    display: inline-block;
+    color: #AF9483;
+    font-size: 35px;
+    text-transform: capitalize;
+    text-align: left;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #AF9483;
+}
+
+.section-header h2::before,
+.section-header h3::before {
+    content: '';
+    position: absolute;
+    display: block;
+    width: 0;
+    height: 0;
+    bottom: 0px;
+    right: 0;
+    border-top: 10px solid;
+    border-right: 10px solid;
+    border-color: transparent #AF9483;
+}
+
+.section-header h2::after,
+.section-header h3::after {
+    content: '';
+    position: absolute;
+    display: block;
+    width: 0;
+    height: 0;
+    bottom: 0px;
+    left: 0;
+    border-top: 10px solid;
+    border-left: 10px solid;
+    border-color: transparent #AF9483;
+}
+
+.section-header p {
+    text-align: left;
+    padding-bottom: 0px;
+}
+
+@media (min-width: 992px) {
+    .section-header p {
+        width: 70%;
+    }
+}
+
+
+/* ------- About Me CSS -------- */
+
+.about {
+    padding: 60px 0 15px 0;
+    position: relative;
+}
+
+.about .row {
+    margin-bottom: 30px;
+}
+
+.about img {
+    width: 100%;
+}
+
+.about h3 {
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.about h4 {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.about p {
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.about a {
+    display: inline-block;
+    padding: 6px 20px;
+    color: #AF9483;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    border: 1px solid #AF9483;
+}
+
+.about a:hover {
+    color: #ffffff;
+    background: #AF9483;
+}
+
+.about .skills h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #666666;
+    margin-bottom: 15px;
+}
+
+.about .skill-name {
+    position: relative;
+    width: 100%;
+}
+
+.about .skill-name p {
+    display: inline-block;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.about .skill-name p:last-child {
+    float: right;
+}
+
+.about .progress {
+    margin-bottom: 15px;
+    border-radius: 0;
+}
+
+.about .progress .progress-bar {
+    background: #AF9483;
+    border-radius: 0;
+}
+
+
+/* Skills Section CSS */
+
+.skills {
+    margin-bottom: 30px;
+}
+
+.skills h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.skill-name {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.skill-name p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: #444;
+}
+
+.skills {
+    margin-bottom: 30px;
+}
+
+.skill-name {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+
+/* Progress Bar css */
+
+.progress {
+    height: 10px;
+    background: #f0f0f0;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 6px;
+    width: 0;
+    transition: width 1.5s ease-in-out;
+    background: linear-gradient(90deg, #AF9483, #8E6F64);
+}
+
+.html-skill {
+    width: 85%;
+}
+
+.css-skill {
+    width: 85%;
+}
+
+.bootstrap-skill {
+    width: 80%;
+}
+
+.java-skill {
+    width: 50%;
+}
+
+.js-skill {
+    width: 75%;
+}
+
+.mysql-skill {
+    width: 50%;
+}
+
+
+/* ------- Experience CSS ------ */
+
+.experience {
+    position: relative;
+    padding: 0;
+}
+
+.experience .section-header p {
+    margin: 0;
+}
+
+.experience .exp-column {
+    margin-top: 30px;
+    padding: 25px 30px;
+    background: #e9ecef;
+}
+
+.experience .exp-column::before {
+    position: absolute;
+    content: "";
+    height: 3px;
+    top: 30px;
+    right: 100%;
+    left: 15px;
+    background: #AF9483;
+}
+
+.experience .exp-column::after {
+    position: absolute;
+    content: "";
+    height: 3px;
+    bottom: 0;
+    right: 15px;
+    left: 100%;
+    background: #AF9483;
+}
+
+.experience .exp-column:hover::before {
+    transition: .3s;
+    right: 15px;
+}
+
+.experience .exp-column:hover::after {
+    transition: .3s;
+    left: 15px;
+}
+
+.experience .exp-date {
+    margin-bottom: 5px;
+    color: #666666;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.experience .exp-date span {
+    font-weight: 400;
+    font-style: italic;
+}
+
+.experience .exp-company {
+    margin-bottom: 0;
+    color: #AF9483;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.experience .exp-designation {
+    margin-bottom: 10px;
+    color: #999999;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.experience .exp-detail {
+    margin-bottom: 0;
+}
+
+
+/* -------- Services CSS ------- */
+
+.services {
+    padding: 60px 0;
+    text-align: center;
+    background: #ffffff;
+}
+
+.services .section-header {
+    text-align: left;
+}
+
+.services .section-header p {
+    margin: 0;
+}
+
+.services .single-service {
+    position: relative;
+    text-align: center;
+    font-weight: 300;
+    margin: 30px 0 0;
+    padding: 25px 15px 30px 15px;
+    background: #e9ecef;
+}
+
+.services .single-service::before {
+    position: absolute;
+    content: "";
+    height: 3px;
+    top: 0;
+    right: 100%;
+    left: 0;
+    background: #AF9483;
+}
+
+.services .single-service::after {
+    position: absolute;
+    content: "";
+    height: 3px;
+    bottom: 0;
+    right: 0;
+    left: 100%;
+    background: #AF9483;
+}
+
+.services .single-service:hover::before {
+    transition: .3s;
+    right: 0;
+}
+
+.services .single-service:hover::after {
+    transition: .3s;
+    left: 0;
+}
+
+.services .single-service .service-icon {
+    font-size: 60px;
+    line-height: 60px;
+    margin: 0 auto 20px;
+    text-align: center;
+    width: 120px;
+    color: #AF9483;
+}
+
+.services .single-service h4,
+.services .single-service h4 a {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.services .single-service p {
+    margin-bottom: 0;
+}
+
+.services .single-service span {
+    position: absolute;
+    height: 100%;
+    width: 0;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+
+/* ------- Portfolio CSS ------- */
+
+.portfolio {
+    position: relative;
+    clear: both;
+    padding: 60px 0 30px 0;
+}
+
+.portfolio .section-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.portfolio #portfolio-flters {
+    padding: 0;
+    margin: -15px 0 30px 0;
+    list-style: none;
+    text-align: center;
+}
+
+.portfolio #portfolio-flters li {
+    cursor: pointer;
+    margin: 15px -3px 5px -3px;
+    display: inline-block;
+    padding: 10px 15px;
+    color: #AF9483;
+    font-size: 14px;
+    text-transform: uppercase;
+    border: 1px solid #AF9483;
+    background: #ffffff;
+    transition: all 0.3s ease-in-out;
+}
+
+.portfolio #portfolio-flters li:hover,
+.portfolio #portfolio-flters li.filter-active {
+    background: #AF9483;
+    color: #ffffff;
+}
+
+.portfolio .portfolio-item {
+    position: relative;
+    height: auto;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.portfolio .portfolio-item figure {
+    margin: 0;
+    height: auto;
+    border-radius: 0;
+    background: none;
+}
+
+.portfolio .portfolio-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+
+/* -------- Contact CSS -------- */
+
+.contact {
+    position: relative;
+    padding: 60px 0;
+}
+
+.contact .contact-info p {
+    margin-bottom: 10px;
+    color: #666666;
+    font-size: 22px;
+    font-weight: 300;
+}
+
+@media (max-width: 575px) {
+    .contact .contact-info p {
+        font-size: 16px;
+    }
+}
+
+.contact .contact-info a {
+    color: #666666;
+}
+
+.contact .contact-info a:hover {
+    color: #AF9483;
+}
+
+.contact .contact-info i {
+    width: 30px;
+    color: #AF9483;
+}
+
+.contact .social {
+    position: relative;
+    width: 100%;
+}
+
+.contact .social a {
+    display: inline-block;
+    margin: 10px 10px 0 0;
+    width: 40px;
+    height: 40px;
+    padding: 1px 0;
+    text-align: center;
+    font-size: 22px;
+    border: 1px solid #AF9483;
+}
+
+.contact .social a i {
+    color: #AF9483;
+}
+
+.contact .social a:hover {
+    background: #AF9483;
+}
+
+.contact .social a:hover i {
+    color: #ffffff;
+}
+
+.contact .form {
+    color: #666666;
+    font-weight: 300;
+}
+
+.contact .form input,
+.contact .form textarea {
+    color: #666666;
+    font-size: 16px;
+    font-weight: 300;
+    padding: 10px 0;
+    border: none;
+    border-bottom: 1px solid #AF9483;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.contact .form button[type="submit"] {
+    padding: 7px 30px 10px 30px;
+    color: #AF9483;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    cursor: pointer;
+    border-radius: 0;
+    border: 1px solid #AF9483;
+    background: #ffffff;
+}
+
+.contact .form button[type="submit"]:hover {
+    background: #AF9483;
+    color: #FFFFFF;
+}
+
+
+/* footer css */
+
+footer {
+    background: #AF9483;
+    color: #fff;
+    padding: 15px 0;
+    text-align: center;
+}
+
+footer a {
+    color: #fff;
+    margin: 0 8px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #000;
+}
